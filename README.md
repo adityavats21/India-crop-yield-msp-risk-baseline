@@ -31,6 +31,22 @@ The analysis identifies yield volatility at state-crop level, tracks production 
 
 Note: `crop_production_source.csv` retains the full unfiltered government dataset; `crop_production_clean.csv` reflects the unit-consistent MSP-aligned scope used for all analysis.
 
+## Dashboard preview
+
+The interactive browser dashboard is available in [`dashboard/index.html`](dashboard/index.html). It presents the major-state volatility queue, coverage rules, and MSP trends without overstating the pending rainfall layer.
+
+### Major-state yield volatility
+
+![Major-state yield volatility](dashboard/yield_volatility.png)
+
+The headline list applies the five-year and five-district eligibility floor described above.
+
+### MSP trends for the scoped crop set
+
+![MSP growth by crop](dashboard/msp_growth.png)
+
+The line chart provides policy-price context only; MSP is not interpreted as realized farmer income.
+
 ## Data sources and scope
 
 - Crop production: [Government of India OGD crop-production catalogue](https://www.data.gov.in/catalog/district-wise-season-wise-crop-production-statistics-0), Ministry of Agriculture & Farmers Welfare. The downloaded source in this project covers 1997-2015; the analysis subset is 2010-2015.
