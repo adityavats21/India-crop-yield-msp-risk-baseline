@@ -27,6 +27,7 @@ The analysis identifies yield volatility at state-crop level, tracks production 
 | `sql/analysis_queries.sql` | 12 documented PostgreSQL business queries |
 | `excel/State_Yield_Summary.xlsx` | Pivot-style summary, lookup formulas and charts |
 | `dashboard/index.html` | Interactive browser dashboard (no BI license required) |
+| `powerbi/README.md` | Power BI Desktop handoff: data sources, three visuals, slicers, and eligibility rules |
 | `docs/India_Agricultural_Risk_Case_Study.pdf` | Recruiter-facing case study |
 
 Note: `crop_production_source.csv` retains the full unfiltered government dataset; `crop_production_clean.csv` reflects the unit-consistent MSP-aligned scope used for all analysis.
@@ -46,6 +47,10 @@ The headline list applies the five-year and five-district eligibility floor desc
 ![MSP growth by crop](dashboard/msp_growth.png)
 
 The line chart provides policy-price context only; MSP is not interpreted as realized farmer income.
+
+## Power BI deliverable
+
+The report build specification is in [`powerbi/README.md`](powerbi/README.md). It uses the same cleaned CSVs and requires exactly three report elements: a state-crop yield-volatility bar chart, an MSP trend line, and crop/state slicers. After building it in Power BI Desktop, save `crop_yield_dashboard.pbix` and an exported PNG or PDF in `powerbi/`.
 
 ## Data sources and scope
 
