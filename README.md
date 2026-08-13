@@ -15,7 +15,7 @@ The analysis identifies yield volatility at state-crop level, tracks production 
 - Analysis is restricted to eight MSP-tracked crops because the full production source mixes units across categories (for example, coconut can be reported in nut count rather than tonnes).
 - Multiple season records for the same state, district, crop and year are aggregated with `SUM` before yield is calculated, eliminating duplicate analytical grain.
 - This scope aligns yield volatility and MSP analysis into one coherent, unit-consistent risk narrative.
-- Headline volatility rankings require at least five years and five districts. Smaller states and UTs remain in the full CSV as indicative observations, but do not enter the dashboard or case-study headline queue.
+- Headline volatility rankings require at least five years and five districts. Smaller states and UTs remain in the full CSV as indicative observations, but do not enter the dashboard or case study headline queue.
 
 ## Deliverables
 
