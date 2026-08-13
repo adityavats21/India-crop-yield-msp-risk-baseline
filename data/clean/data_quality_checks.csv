@@ -1,0 +1,7 @@
+check,result
+crop rows,15532
+crop duplicate grain,0
+null yield,0
+years covered,2010-2015
+state count,31
+crops excluded (unit inconsistency),"All non-MSP-aligned crops excluded: mixed production units (for example, coconut in nut count) make cross-crop yield comparisons unreliable."
