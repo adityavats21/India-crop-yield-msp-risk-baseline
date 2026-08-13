@@ -1,4 +1,4 @@
-# Crop Yield Volatility & MSP Risk Baseline — India (Rainfall Layer Pending)
+# Crop Yield Volatility & MSP Risk Baseline — India (Rainfall Layer: Data Pending)
 
 ## Business question
 
