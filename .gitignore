@@ -1,3 +1,4 @@
 data/agri_risk.sqlite
+data/raw/rainfall_source.csv
 .DS_Store
 __pycache__/
