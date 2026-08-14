@@ -1,5 +1,7 @@
 # Crop Yield Volatility & MSP Risk Baseline — India (Rainfall Layer: Data Pending)
 
+🔗 **[Live Dashboard](dashboard/index.html)** · 📄 **[Case Study PDF](docs/India_Agricultural_Risk_Case_Study.pdf)** · 📊 **[Excel Workbook](excel/State_Yield_Summary.xlsx)**
+
 ## Business question
 
 Which state-crop combinations have the greatest yield volatility, and does MSP growth provide meaningful protection against that risk?
